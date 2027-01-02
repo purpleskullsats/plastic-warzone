@@ -1,8 +1,8 @@
 {
- "ver": 51,
- "name": "1.51",
- "notes": "Fixes the update button, so from now on new versions turn up on the menu by themselves",
- "file": "../6c36fbe112c30ac79d36e51e2807c301122a7024/Plastic-Warzone.apk",
- "sha256": "257d23df129c6f2da1834061b7d3853a9520a10885494c416d0a43209e5d952b",
- "size": 88413039
+ "ver": 52,
+ "name": "1.52",
+ "notes": "New name, new title screen, and a download that's a quarter smaller",
+ "file": "../2eda3023a1036cd2e698f84e70af986c3c9fd41c/Plastic-Warzone.apk",
+ "sha256": "0a197777d3a7082616d968264db9ddc286a5c5aefee030f6eac61da718394c29",
+ "size": 65327983
 }
