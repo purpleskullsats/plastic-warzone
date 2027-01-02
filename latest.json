@@ -1,8 +1,8 @@
 {
- "ver": 50,
- "name": "1.50",
- "notes": "Garden: quick chess puzzles instead of a full game. Read the blackboard on the fence and find the checkmate",
- "file": "../e1a9a6654d82355e5b9a4b37f1489c3347ba296c/Plastic-Warzone.apk",
- "sha256": "ef6e73adb0f1844d938cd37cfc285845364fa8b091ca879a9cb5cc07ebdfb06b",
+ "ver": 51,
+ "name": "1.51",
+ "notes": "Fixes the update button, so from now on new versions turn up on the menu by themselves",
+ "file": "../6c36fbe112c30ac79d36e51e2807c301122a7024/Plastic-Warzone.apk",
+ "sha256": "257d23df129c6f2da1834061b7d3853a9520a10885494c416d0a43209e5d952b",
  "size": 88413039
 }
