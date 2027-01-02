@@ -1,6 +1,6 @@
-# Plastic Warzone
+# Toy Infantry
 
-Toy soldiers at war. A game for Android phones.
+A game of plastic soldiers, for Android phones.
 
 **To play:** download `Plastic-Warzone.apk` on your phone and open it. Android will ask you to allow the install.
 
